@@ -23,8 +23,8 @@ Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
 # Acknowledgments for the Support
 * [Stanley Winston](https://steamcommunity.com/profiles/76561198807405667/)
 * T D
+* Hycron
 * [Tenno](https://steamcommunity.com/profiles/76561198164515903/)
 * WoozyMasta
 * Nick Play
-* Hycron
 * Jürgen 94
