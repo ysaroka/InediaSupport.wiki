@@ -27,5 +27,6 @@ Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
 * Hycron (Havoc Zero)
 * [Tenno](https://steamcommunity.com/profiles/76561198164515903/)
 * WoozyMasta
+* [devkirkir](https://steamcommunity.com/id/kitty_manager/)
 * Nick Play
 * Jürgen 94
