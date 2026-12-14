@@ -30,3 +30,4 @@ Crypto wallets (you can create a wallet [here](https://trustwallet.com/)):
 * [devkirkir](https://steamcommunity.com/id/kitty_manager/)
 * Nick Play
 * Jürgen 94
+* Koalaa
